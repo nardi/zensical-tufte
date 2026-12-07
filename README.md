@@ -39,6 +39,19 @@ the files of the Python package. Exclude them:
 glob = ["mkdocs_theme.yml", "__init__.py", "__pycache__/*"]
 ```
 
+## LaTeX math
+
+The theme renders LaTeX math with MathJax. Enable the `pymdownx.arithmatex`
+extension in its generic mode:
+
+```toml
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+```
+
+Write inline math as `$...$` and display math as `$$...$$`. MathJax is
+loaded from jsDelivr, and only on pages that contain math.
+
 ## The documentation site switcher
 
 The header can show a dropdown that links the documentation sites of the
